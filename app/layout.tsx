@@ -72,9 +72,10 @@ export default function RootLayout({
           <CustomCursor />
           
           {/* Main content */}
-           <Analytics />
+          
           <main>{children}</main>
         </LenisProvider>
+         <Analytics />
       </body>
     </html>
   );
