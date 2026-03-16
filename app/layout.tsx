@@ -4,6 +4,7 @@ import "./globals.css";
 import { NoiseOverlay } from "@/components/noise-overlay";
 import { CustomCursor } from "@/components/custom-cursor";
 import { LenisProvider } from "@/components/lenis-provider";
+import { Analytics } from '@vercel/analytics/next';
 
 // Harmond - Display font (fallback: Playfair Display)
 const harmond = Playfair_Display({
@@ -71,6 +72,7 @@ export default function RootLayout({
           <CustomCursor />
           
           {/* Main content */}
+           <Analytics />
           <main>{children}</main>
         </LenisProvider>
       </body>
